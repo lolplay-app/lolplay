@@ -2,7 +2,7 @@
 
 Analiza tus partidas de League of Legends cuando terminan y te dice qué mejorar. También te sugiere campeones y builds. Es gratis, solo para Windows, y nunca elige ni banea por ti.
 
-## [Descargar LolPlay](https://github.com/ismaelarafernandez/lolplay/releases/latest/download/LolPlay-Setup.exe)
+## [Descargar LolPlay](https://github.com/lolplay-app/lolplay/releases/latest/download/LolPlay-Setup.exe)
 
 Hace falta invitación. Antes de instalarla, pásale a quien te la recomendó el correo de Google con el que vas a entrar.
 
